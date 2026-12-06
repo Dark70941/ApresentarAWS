@@ -1,0 +1,7 @@
+flask
+openai
+chromadb
+python-dotenv
+tiktoken
+tqdm
+gunicorn
